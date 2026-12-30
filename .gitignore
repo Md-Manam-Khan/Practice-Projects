@@ -6,6 +6,8 @@ desktop.ini
 # === Editors / IDEs ===
 .vscode/
 .idea/
+.freebuff/
+*.iml
 *.swp
 *.swo
 *~
